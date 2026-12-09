@@ -1,0 +1,16 @@
+# WoTE (ICCV 2025) released checkpoint, run from cap6614/wote_pkg (needs it on PYTHONPATH)
+_target_: wote_pkg.WoTE.WoTE_agent.WoTEAgent
+_convert_: 'all'
+
+config:
+  _target_: wote_pkg.WoTE.configs.default.WoTEConfig
+  _convert_: 'all'
+
+trajectory_sampling:
+  _target_: nuplan.planning.simulation.trajectory.trajectory_sampling.TrajectorySampling
+  _convert_: 'all'
+  time_horizon: 4
+  interval_length: 0.5
+
+checkpoint_path: null
+lr: 1e-4

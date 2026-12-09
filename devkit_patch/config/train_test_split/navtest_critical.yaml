@@ -1,0 +1,4 @@
+defaults:
+  - scene_filter: navtest_critical
+
+data_split: test
