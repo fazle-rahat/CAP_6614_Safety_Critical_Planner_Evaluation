@@ -1,0 +1,13 @@
+# Analysis environment: the statistics (tiers, attribution, matched controls, max-yield search), the Waymo tables
+# and the figures, computed from existing per-scene result CSVs and candidate dumps. These are the versions the
+# paper's numbers were produced with (Anaconda 2024.10, Python 3.12.7). Other numpy versions can break exact ties
+# between equal-yield threshold sets in the planner-tuned max-yield search (Section 5.4) differently.
+#
+# Planner inference, NAVSIM scoring, scene mining, the qualitative renders and the Waymo conversion need the full
+# environment in requirements/drive-jepa-env.txt (and requirements/vllm-env.txt for AutoVLA). See README.md.
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+matplotlib==3.9.2
+pyyaml==6.0.1
+pillow==10.4.0
