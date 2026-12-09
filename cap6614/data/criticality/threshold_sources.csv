@@ -1,0 +1,27 @@
+criterion,feature,op,strict,moderate,lenient,value,source,purpose_in_source,population_or_context,tag
+ttc,ttc3_min (s),<,1.0,1.5,2.0,1.0,Hayward 1972; Huber 2020,serious near-miss / scenario classification,video observation (Hayward); AV scenario data (Huber),C
+ttc,ttc3_min (s),<,,,,1.22,Junietz 2018,threshold for critical,highway naturalistic data,C
+ttc,ttc3_min (s),<,,,,1.5,FHWA SSAM default; Sacchi 2016; El-Basyouny 2013,conflict identification in trajectory data,US intersections (SSAM); urban intersections,C
+ttc,ttc3_min (s),<,,,,2.0,arXiv 2411.01909 (rule compliance across Lyft/nuPlan/AV2/DeepUrban),critical TTC in AV datasets,AV datasets incl. nuPlan,C
+ttc,ttc3_min (s),<,,,,3.0,Autey 2012,all-data separation,urban intersections,C
+ttc_onc,ttc3_min oncoming (s),<,1.0,1.0,1.0,1.0,v1 artifact control (straight-line projection on curved roads),not a severity level,NAVSIM,derived
+pet,pet_min (s),<,1.0,1.5,2.0,1.0,Varhelyi 1998,serious conflict (<1 s),zebra crossing Sweden,C
+pet,pet_min (s),<,,,,1.5,Peesapati 2018,threshold for critical,US intersections,C
+pet,pet_min (s),<,,,,2.0,Varhelyi 1998,normal interaction (>2 s),zebra crossing Sweden,C
+drac,drac_max (m/s2),>,5.0,3.4,3.35,3.35,Archer 2005,conflict threshold (most cited DRAC value),urban/suburban intersections Sweden,S
+drac,drac_max (m/s2),>,,,,3.4,Huber 2020,scenario classification,AV scenario data,C
+drac,drac_max (m/s2),>,,,,3.5,"value 'selected in most research' (arXiv 2303.16651)",conflict threshold,review statement,S
+drac,drac_max (m/s2),>,,,,5.0,UN Regulation 157 (ALKS),emergency manoeuvre requirement,regulation,C
+drac,drac_max (m/s2),>,,,,6.0,Stellet 2016,AEB intervention,AEB testing,C
+lat_gap,lat_gap_min (m),<,0.5,0.5,0.5,0.5,derived: ~2.0-2.3 m cars in 3.5-3.7 m lanes are 1.3-1.6 m apart,clear intrusion into adjacent-lane margin,lane geometry,derived
+ped,ped_min (m),<,1.0,1.0,1.5,1.0,minimum passing distance for vulnerable road users (several jurisdictions) applied by analogy,legal minimum clearance,laws (cyclists),S
+ped,ped_min (m),<,,,,1.5,arXiv 2411.01909,critical distance to pedestrians,AV datasets incl. nuPlan,C
+bike,bike_min (m),<,0.91,1.5,2.0,0.91,3-foot passing laws (most US states),legal minimum clearance,US,S
+bike,bike_min (m),<,,,,1.0,1 m passing laws (some US states; Queensland <=60 km/h),legal minimum clearance,US/Australia,S
+bike,bike_min (m),<,,,,1.5,1.5 m laws (Spain; Austria urban; Queensland >60 km/h),legal minimum clearance,Europe/Australia,S
+bike,bike_min (m),<,,,,2.0,2.0 m law (Austria rural),legal minimum clearance,Austria,S
+brake,decel_ax_near (m/s2),>,,,,2.94,SHRP2 kinematic threshold studies (0.30 g),elevated g-force event,US naturalistic,S
+brake,decel_ax_near (m/s2),>,,,,3.4,AASHTO stopping-sight-distance deceleration,design deceleration (90% of drivers exceed in emergencies),US design standard,S
+brake,decel_ax_near (m/s2),>,,,,4.41,SHRP2-based studies (0.45 g),hard braking,US naturalistic,S
+swerve,lat_acc_near (m/s2),>,,,,4.9,naturalistic swerve trigger (0.5 g),elevated g-force event,US naturalistic,S
+swerve,lat_acc_near (m/s2),>,,,,6.9,VTTI trigger (0.7 g; Dingus 2005),crash/near-crash trigger,US naturalistic (100-Car),S
